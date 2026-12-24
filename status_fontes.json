@@ -1,0 +1,25 @@
+{
+  "verificadoEm": "19/12/2026 19:52",
+  "fontes": [
+    {
+      "nome": "Estratégia Concursos — Área Ambiental",
+      "status": "ok",
+      "detalhe": "Base inicial carregada"
+    },
+    {
+      "nome": "PCI Concursos — Nacional",
+      "status": "ok",
+      "detalhe": "Base inicial carregada"
+    },
+    {
+      "nome": "API Querido Diário (Diários Municipais)",
+      "status": "ok",
+      "detalhe": "Pronto para consulta diária"
+    },
+    {
+      "nome": "Gemini 2.5 Flash + Google Search",
+      "status": "ok",
+      "detalhe": "Pronto para consulta diária"
+    }
+  ]
+}

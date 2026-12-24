@@ -1,0 +1,1315 @@
+{
+  "baseDate": "19/12/2026",
+  "concursos": [
+    {
+      "id": "cetesb-sp",
+      "porNivel": {
+        "Médio / Técnico": {
+          "salarioInicial": 5614.38,
+          "salarioInicialTexto": "R$ 5.614,38 (Médio/Técnico — Edital 02/2026)",
+          "salarioFinal": null,
+          "salarioFinalTexto": "Evolução por competência (PCCR CLT interno — teto não publicado no edital)",
+          "formacoes": [
+            "Ensino Médio / Técnico"
+          ]
+        },
+        "Superior": {
+          "salarioInicial": 12023.52,
+          "salarioInicialTexto": "R$ 8.971,98 (Biologia/Geral) a R$ 12.023,52 (c/ piso Eng./Quím./Geol. — Edital 01/2026)",
+          "salarioFinal": null,
+          "salarioFinalTexto": "Evolução por competência (PCCR CLT interno — teto não publicado no edital)",
+          "formacoes": [
+            "Ciências Biológicas",
+            "Engenharia Ambiental",
+            "Engenharia Sanitária",
+            "Engenharia Florestal",
+            "Agronomia",
+            "Química",
+            "Engenharia Civil",
+            "Oceanografia",
+            "Geografia"
+          ]
+        }
+      },
+      "formacoes": [
+        "Ensino Médio / Técnico",
+        "Ciências Biológicas",
+        "Engenharia Ambiental",
+        "Engenharia Sanitária",
+        "Engenharia Florestal",
+        "Agronomia",
+        "Química",
+        "Engenharia Civil",
+        "Oceanografia",
+        "Geografia"
+      ],
+      "fonteFinal": "Editais 01, 02 e 07/2026 (FCC) + Portal da Transparência SP (regime CLT sem teto fixo publicado)",
+      "orgao": "CETESB — Companhia Ambiental do Estado de SP",
+      "uf": "SP",
+      "esfera": "Estadual",
+      "tipoOrgao": "SISNAMA / Ambientais",
+      "status": "Edital Aberto",
+      "alerta": "Inscrições prorrogadas até 11/01/2027! Prova adiada p/ 07/03",
+      "alertaNivel": "info",
+      "escolaridade": [
+        "Médio / Técnico",
+        "Superior"
+      ],
+      "cargos": "Técnico Ambiental/Admin. (23 vagas) e Analistas (84 vagas: Biologia, Eng. Ambiental/Sanitária, Florestal, Agronômica, Química, Civil, Oceanografia, Geografia)",
+      "vagasNum": 107,
+      "vagasTexto": "107 imediatas + CR",
+      "cotas": "PcD + Sistema de Pontuação Diferenciada para Pretos, Pardos e Indígenas (SP)",
+      "salarioInicial": 12023.52,
+      "salarioInicialTexto": "R$ 5.614,38 (Médio/Téc.) · R$ 8.971,98 a R$ 12.023,52 (Superior c/ piso Eng./Quím./Geol.)",
+      "salarioFinal": null,
+      "salarioFinalTexto": "Evolução por competência (PCCR CLT interno — teto não publicado no edital)",
+      "fonteRemuneracao": "Confirmado nos Editais 01, 02 e 07/2026 (Retificação de 17/12/2026)",
+      "beneficios": "Vale-Alimentação R$ 378 + Vale-Refeição R$ 1.127 (R$ 46,96 x 24 dias) + PLR (~R$ 13.500/ano média 2025) + Plano de Saúde + Auxílio-Creche R$ 665 + Auxílio PcD R$ 1.331 + Ajuda Teletrabalho + FGTS 8%.",
+      "banca": "FCC",
+      "inscricaoFim": "2027-01-11",
+      "inscricaoTexto": "Prorrogadas até 11/01/2027 às 23h59 (boleto até 12/01/2027)",
+      "provaData": "2027-03-07",
+      "provaTexto": "07/03/2027 (adiada de 21/02 — Edital nº 07/2026)",
+      "criterio": "Editais 01/2026 e 02/2026 retificados em 17/12/2026 (Edital nº 07/2026): inscrições prorrogadas e provas remarcadas para março/2027.",
+      "linkPagina": "https://www.concursosfcc.com.br/concursos/cetes126/",
+      "linkEdital": "https://www.cetesb.sp.gov.br/cetesb/noticias/cetesb_prorroga_inscricao_concurso",
+      "oculto": false
+    },
+    {
+      "id": "sp-aguas",
+      "formacoes": [
+        "Qualquer Graduação"
+      ],
+      "fonteFinal": "Divulgação oficial SP Águas / Contrato FGV (set/2026 — Plano de Carreira SP Águas)",
+      "orgao": "SP Águas — Agência de Águas do Estado de SP",
+      "uf": "SP",
+      "esfera": "Estadual",
+      "tipoOrgao": "Agências Reguladoras",
+      "status": "Edital Aberto",
+      "alerta": "Prorrogado (1ª Retificação) — encerra em 21/12 às 18h!",
+      "alertaNivel": "urgente",
+      "escolaridade": [
+        "Superior"
+      ],
+      "cargos": "Especialista em Regulação e Fiscalização de Recursos Hídricos I (170) e Analista de Suporte à Regulação I (20) — aceita qualquer graduação",
+      "vagasNum": 190,
+      "vagasTexto": "190 imediatas + CR",
+      "cotas": "PcD + Sistema de Pontuação Diferenciada para Pretos, Pardos e Indígenas (heteroidentificação FGV)",
+      "salarioInicial": 12070,
+      "salarioInicialTexto": "R$ 10.366,00 (Analista) · R$ 12.070,00 (Especialista)",
+      "salarioFinal": 20628.67,
+      "salarioFinalTexto": "R$ 17.716,39 (Analista) · R$ 20.628,67 (Especialista — topo oficial)",
+      "fonteRemuneracao": "Confirmado no Edital nº 01/2026 (1ª Retificação em 17/12/2026)",
+      "beneficios": "Vale-Refeição de R$ 55,00 por dia efetivamente trabalhado (~R$ 1.210/mês) + Avaliação de Títulos (etapa classificatória). Regime CLT permanente.",
+      "banca": "FGV",
+      "inscricaoFim": "2026-12-21",
+      "inscricaoTexto": "Prorrogadas até 21/12/2026 às 18h (boleto até 22/12; taxa R$ 110)",
+      "provaData": "2027-01-31",
+      "provaTexto": "31/01/2027 (São Paulo/SP)",
+      "criterio": "Edital 01/2026 (FGV) com 1ª Retificação publicada em 17/12/2026 prorrogando o prazo de inscrição até 21/12.",
+      "linkPagina": "https://conhecimento.fgv.br/concursos/spaguas26",
+      "linkEdital": "https://conhecimento.fgv.br/sites/default/files/concursos/edital_sp_aguas_versao-final-revisao-comissao-versao-aprovada-1.pdf",
+      "oculto": false
+    },
+    {
+      "id": "ima-sc",
+      "porNivel": {
+        "Médio / Técnico": {
+          "salarioInicial": 7810,
+          "salarioInicialTexto": "R$ 7.810,00 (Assistente/Técnico — Lei 19.665/2025)",
+          "salarioFinal": 17886.3,
+          "salarioFinalTexto": "R$ 17.886,30 (Assistente — topo Lei 19.665/2025)",
+          "formacoes": [
+            "Ensino Médio / Técnico"
+          ]
+        },
+        "Superior": {
+          "salarioInicial": 12300,
+          "salarioInicialTexto": "R$ 12.300,00 (Analista/Superior — Lei 19.665/2025)",
+          "salarioFinal": 26000,
+          "salarioFinalTexto": "> R$ 26.000,00 (Analista — topo Lei 19.665/2025)",
+          "formacoes": [
+            "Ciências Biológicas",
+            "Engenharia Ambiental",
+            "Engenharia Sanitária",
+            "Engenharia Florestal",
+            "Agronomia",
+            "Geografia",
+            "Geologia",
+            "Medicina Veterinária",
+            "Química",
+            "Qualquer Graduação"
+          ]
+        }
+      },
+      "formacoes": [
+        "Ensino Médio / Técnico",
+        "Ciências Biológicas",
+        "Engenharia Ambiental",
+        "Engenharia Sanitária",
+        "Engenharia Florestal",
+        "Agronomia",
+        "Geografia",
+        "Geologia",
+        "Medicina Veterinária",
+        "Química",
+        "Qualquer Graduação"
+      ],
+      "fonteFinal": "Lei Estadual SC nº 19.665/2025 (Plano de Carreira IMA-SC / Folha Dirigida set/2026)",
+      "orgao": "IMA-SC — Instituto do Meio Ambiente de Santa Catarina",
+      "uf": "SC",
+      "esfera": "Estadual",
+      "tipoOrgao": "SISNAMA / Ambientais",
+      "status": "Edital Aberto",
+      "alerta": "Prorrogado por liminar — encerra em 21/12 às 23h59!",
+      "alertaNivel": "urgente",
+      "escolaridade": [
+        "Médio / Técnico",
+        "Superior"
+      ],
+      "cargos": "Assistente Técnico e Analista de Controle/Fiscalização Ambiental (Biologia, Eng. Ambiental/Sanitária, Florestal, Agronomia, Geografia, Geologia, Vet., Química e Analista Admin. qualquer graduação)",
+      "vagasNum": 18,
+      "vagasTexto": "18 imediatas + CR (Errata nº 01)",
+      "cotas": "PcD + autodeclaração para Pretos, Pardos, Indígenas e Quilombolas (incluída na retificação de 16/12/2026)",
+      "salarioInicial": 12300,
+      "salarioInicialTexto": "R$ 7.810,00 (Assistente/Téc.) · R$ 12.300,00 (Analista/Sup.)",
+      "salarioFinal": 26000,
+      "salarioFinalTexto": "R$ 17.886,30 (Assistente) · > R$ 26.000,00 (Analista — Lei 19.665/2025)",
+      "fonteRemuneracao": "Confirmado no Edital nº 001/2026 retificado em 16/12/2026 (Lei Est. 19.665/2025)",
+      "beneficios": "Subsídio estatutário (40h) + Auxílio-Alimentação de R$ 550,00 pago separadamente.",
+      "banca": "FURB",
+      "inscricaoFim": "2026-12-21",
+      "inscricaoTexto": "Prorrogadas até 21/12/2026 às 23h59 (pgto até 22/12)",
+      "provaData": "2027-02-14",
+      "provaTexto": "14/02/2027 (Florianópolis/SC — mantida)",
+      "criterio": "Edital nº 001/2026 retificado em 16/12/2026 (liminar prorrogou inscrições até 21/12 e incluiu listas PPI/Quilombolas).",
+      "linkPagina": "https://concursos.furb.br/concurso/584-instituto-do-meio-ambiente-de-santa-catarina-concurso",
+      "linkEdital": "https://concursos.furb.br/concurso/584-instituto-do-meio-ambiente-de-santa-catarina-concurso",
+      "oculto": false
+    },
+    {
+      "id": "cirsop-sp",
+      "porNivel": {
+        "Médio / Técnico": {
+          "salarioInicial": 3000,
+          "salarioInicialTexto": "R$ 3.000,00 (Assistente Administrativo — Médio)",
+          "formacoes": [
+            "Ensino Médio / Técnico"
+          ]
+        },
+        "Superior": {
+          "salarioInicial": 9000,
+          "salarioInicialTexto": "R$ 9.000,00 (Assistente Técnico — Eng. Ambiental/Sanitária/Civil)",
+          "formacoes": [
+            "Engenharia Ambiental",
+            "Engenharia Sanitária",
+            "Engenharia Civil"
+          ]
+        }
+      },
+      "formacoes": [
+        "Ensino Médio / Técnico",
+        "Engenharia Ambiental",
+        "Engenharia Sanitária",
+        "Engenharia Civil"
+      ],
+      "fonteFinal": "Edital Normativo nº 001/2026 (GL Consultoria — tabela de progressão não publicada)",
+      "orgao": "CIRSOP-SP — Consórcio de Resíduos Sólidos do Oeste Paulista",
+      "uf": "SP",
+      "esfera": "Municipal / Consórcio",
+      "tipoOrgao": "SISNAMA / Ambientais",
+      "status": "Edital Aberto",
+      "alerta": "Inscrições abertas até 14/01/2027 (13h)",
+      "alertaNivel": "info",
+      "escolaridade": [
+        "Médio / Técnico",
+        "Superior"
+      ],
+      "cargos": "Assistente Técnico (Eng. Ambiental, Sanitária ou Civil) e Assistente Administrativo",
+      "vagasNum": 0,
+      "vagasTexto": "Cadastro de Reserva (CR)",
+      "cotas": "Conforme Edital Normativo nº 001/2026 (GL Consultoria)",
+      "salarioInicial": 9000,
+      "salarioInicialTexto": "R$ 3.000,00 (Médio) · R$ 9.000,00 (Superior — Eng. Ambiental/Sanitária)",
+      "salarioFinal": null,
+      "salarioFinalTexto": "Salário CLT fixo em edital (progressão a confirmar no plano de empregos do consórcio)",
+      "fonteRemuneracao": "Confirmado no Edital Normativo nº 001/2026",
+      "beneficios": "Emprego público CLT (40h semanais) com FGTS 8% e vantagens previstas em edital.",
+      "banca": "GL Consultoria",
+      "inscricaoFim": "2027-01-14",
+      "inscricaoTexto": "14/12/2026 a 14/01/2027 (13h)",
+      "provaData": "2027-02-14",
+      "provaTexto": "14/02/2027",
+      "criterio": "Edital Normativo nº 001/2026 publicado com cronograma oficial.",
+      "linkPagina": "https://cursosdoportal.com.br/noticias/concurso-cirsop-sp-edital-salarios-ate-r-9-mil",
+      "linkEdital": "",
+      "oculto": false
+    },
+    {
+      "id": "sema-ma",
+      "porNivel": {
+        "Médio / Técnico": {
+          "vagasTexto": "35 imediatas (Técnico Ambiental) + CR",
+          "salarioInicial": 3160.7,
+          "salarioInicialTexto": "R$ 3.160,70 (Técnico Ambiental — Médio Profissionalizante)",
+          "salarioFinal": null,
+          "salarioFinalTexto": "Tabela Técnico Ambiental (Lei 12.506/2025) + AQ e quinquênio",
+          "formacoes": [
+            "Ensino Médio / Técnico"
+          ]
+        },
+        "Superior": {
+          "vagasTexto": "75 imediatas (Analista Ambiental — 15 especialidades) + CR",
+          "salarioInicial": 6046.56,
+          "salarioInicialTexto": "R$ 6.046,56 (Analista Ambiental — Ref. 1)",
+          "salarioFinal": 8857,
+          "salarioFinalTexto": "R$ 8.857,00 (Analista — Classe Especial Ref. 11, Lei 12.506/2025) + AQ até 20%",
+          "formacoes": [
+            "Engenharia Florestal",
+            "Ciências Biológicas",
+            "Agronomia",
+            "Engenharia Ambiental",
+            "Engenharia Civil",
+            "Geografia",
+            "Geologia",
+            "Oceanografia",
+            "Química",
+            "Área Ambiental (Superior)"
+          ]
+        }
+      },
+      "formacoes": [
+        "Ensino Médio / Técnico",
+        "Engenharia Florestal",
+        "Ciências Biológicas",
+        "Agronomia",
+        "Engenharia Ambiental",
+        "Engenharia Civil",
+        "Geografia",
+        "Geologia",
+        "Oceanografia",
+        "Química",
+        "Área Ambiental (Superior)"
+      ],
+      "fonteFinal": "Lei Estadual MA nº 12.506/2025 (Anexo Único, Classe Especial Ref. 11) + Lei nº 9.664/2012",
+      "orgao": "SEMA-MA — Secretaria de Meio Ambiente (Unificado MA)",
+      "uf": "MA",
+      "esfera": "Estadual",
+      "tipoOrgao": "SISNAMA / Ambientais",
+      "status": "Edital Aberto",
+      "alerta": "Suspenso pelo TCE-MA (confirmado pela FCC em 14/12; recurso pendente)",
+      "alertaNivel": "alerta",
+      "escolaridade": [
+        "Médio / Técnico",
+        "Superior"
+      ],
+      "cargos": "Analista Ambiental (75 vagas em 15 especialidades: Eng. Florestal, Biologia, Agronomia, Eng. Ambiental, Civil, Geografia, Geologia, Pesca, Geoprocessamento, Oceanografia, Bioquímica) e Técnico Ambiental (35 vagas)",
+      "vagasNum": 110,
+      "vagasTexto": "110 imediatas (75 Analista + 35 Técnico) + CR",
+      "cotas": "10% PcD e 20% Negros previstos no 2º Edital Unificado MA",
+      "salarioInicial": 6046.56,
+      "salarioInicialTexto": "R$ 3.160,70 (Técnico) · R$ 6.046,56 (Analista — Ref. 1)",
+      "salarioFinal": 8857,
+      "salarioFinalTexto": "R$ 8.857,00 (Analista — Classe Especial Ref. 11, Lei 12.506/2025) + AQ até 20% e quinquênio",
+      "fonteRemuneracao": "2º Edital Unificado MA (FCC) e Lei Estadual nº 12.506/2025",
+      "beneficios": "Adicional de Qualificação (AQ: +10% especialização, +15% mestrado, +20% doutorado — inicial chega a R$ 7.255,87 com doutorado) + quinquênio.",
+      "banca": "FCC",
+      "inscricaoFim": "2027-02-04",
+      "inscricaoTexto": "Original: 05/01 a 04/02/2027 (suspenso aguardando decisão de mérito do TCE-MA)",
+      "provaData": "2027-04-11",
+      "provaTexto": "Original: 11/04/2027 (suspenso)",
+      "criterio": "Suspensão oficializada pela SEAD/FCC em 14/12/2026 (Decisão Monocrática nº 03/2026 do TCE-MA); Governo do MA recorreu e aguarda julgamento.",
+      "linkPagina": "https://concursos.estrategia.com/portal/concurso-sema-ma/",
+      "linkEdital": "",
+      "oculto": false
+    },
+    {
+      "id": "pericia-ma",
+      "formacoes": [
+        "Ciências Biológicas",
+        "Engenharia Ambiental",
+        "Engenharia Florestal",
+        "Engenharia Sanitária",
+        "Agronomia",
+        "Geologia",
+        "Geografia"
+      ],
+      "fonteFinal": "Tabela Carreira Perito Criminal MA (2026) + Folha de Pagamento MA set/2026 (mediana R$ 22.800,87)",
+      "orgao": "Perícia Oficial de Natureza Criminal do Maranhão (PC-MA)",
+      "uf": "MA",
+      "esfera": "Estadual",
+      "tipoOrgao": "Perícia / Polícia",
+      "status": "Edital Aberto",
+      "alerta": "Inscrições encerradas — Prova em 10/01/2027",
+      "alertaNivel": "info",
+      "escolaridade": [
+        "Superior"
+      ],
+      "cargos": "Perito Criminal — Cargo 10 (Biólogo), Cargo 12 (Eng. Ambiental, Florestal, Sanitarista, Agrônomo, Biólogo) e Cargo 19 (Geólogo/Geógrafo)",
+      "vagasNum": 76,
+      "vagasTexto": "76 imediatas + CR (total do edital)",
+      "cotas": "PcD e Negros conforme Edital nº 1 Cebraspe (atualizado c/ retificações)",
+      "salarioInicial": 14675.58,
+      "salarioInicialTexto": "R$ 14.675,58 (Perito Criminal — inicial edital)",
+      "salarioFinal": 21000,
+      "salarioFinalTexto": "~R$ 21.000,00 (topo tabela MA; mediana real da folha set/2026: R$ 22.800,87)",
+      "fonteRemuneracao": "Edital nº 1/2026 (Cebraspe) e Portal da Transparência MA (set/2026)",
+      "beneficios": "Carreira estatutária de Perícia Oficial Criminal do Estado do Maranhão.",
+      "banca": "Cebraspe",
+      "inscricaoFim": "2026-10-05",
+      "inscricaoTexto": "Encerradas em 05/10/2026",
+      "provaData": "2027-01-10",
+      "provaTexto": "10/01/2027",
+      "criterio": "Edital publicado e retificado (inclusão de Biologia no Cargo 12 em 29/07/2026); aguardando prova.",
+      "linkPagina": "https://www.cebraspe.org.br/concursos/pericia_oficial_ma_26",
+      "linkEdital": "https://www.cebraspe.org.br/concursos/pericia_oficial_ma_26",
+      "oculto": false
+    },
+    {
+      "id": "pc-ac",
+      "formacoes": [
+        "Ciências Biológicas",
+        "Engenharia Ambiental",
+        "Engenharia Sanitária",
+        "Engenharia Florestal",
+        "Agronomia",
+        "Medicina Veterinária"
+      ],
+      "orgao": "PC-AC — Polícia Civil do Acre (Perito Criminal Ambiental/Biologia)",
+      "uf": "AC",
+      "esfera": "Estadual",
+      "tipoOrgao": "Perícia / Polícia",
+      "status": "Edital Aberto",
+      "alerta": "Retificado em 15/12 — inscrições prorrogadas até 15/01/2027!",
+      "alertaNivel": "info",
+      "escolaridade": [
+        "Superior"
+      ],
+      "cargos": "Perito Criminal — Área 1: Ambiental (3 vagas: Biologia, Eng. Ambiental/Sanitária, Florestal, Agronômica, Cartográfica, Vet.) e Área 2: Ciências Biológicas (2 vagas)",
+      "vagasNum": 5,
+      "vagasTexto": "5 vagas ambientais/biológicas (11 Perito / 139 total)",
+      "cotas": "5% PcD (regras de laudo atualizadas na retificação de 15/12/2026); MP-AC emitiu Recomendação nº 31/2026",
+      "salarioInicial": 14629.25,
+      "salarioInicialTexto": "R$ 14.629,25 (Perito Criminal — dedicação exclusiva, até 40h)",
+      "salarioFinal": 27000,
+      "salarioFinalTexto": "~R$ 27.000,00 (topo da carreira de Perito Criminal do Acre)",
+      "fonteRemuneracao": "Confirmado no Edital nº 001 SEAD/PCAC e retificações de 11/12 e 15/12/2026",
+      "fonteFinal": "Tabela Carreira Perito Criminal AC 2026 (Mapa Concursos — levantamento abril/2026)",
+      "beneficios": "Regime estatutário com dedicação exclusiva; avaliação de títulos, TAF e curso de formação.",
+      "banca": "IDECAN",
+      "inscricaoFim": "2027-01-15",
+      "inscricaoTexto": "Prorrogadas até 15/01/2027 (taxa R$ 105)",
+      "provaData": "2027-02-28",
+      "provaTexto": "28/02/2027 (adiada de 24/01 — 13 cidades do AC)",
+      "criterio": "Edital nº 001 SEAD/PCAC retificado em 11/12 e 15/12/2026 (mudanças em laudos PcD, aplicação e discursiva).",
+      "linkPagina": "https://www.idecan.org.br",
+      "linkEdital": "https://concursos.estrategia.com/portal/concurso-pc-ac-edital-e-retificado/",
+      "oculto": true
+    },
+    {
+      "id": "inea-rj",
+      "porNivel": {
+        "Médio / Técnico": {
+          "vagasTexto": "32 vagas previstas (10 Téc. Ambiental, 6 Téc. Florestal, 3 Téc. Química, etc.)",
+          "salarioInicial": 2212.06,
+          "salarioInicialTexto": "Est. R$ 2.212,06 (Médio/Técnico — jul/2026) + AQ e aux. alim. ~R$ 964",
+          "salarioFinal": 3977.05,
+          "salarioFinalTexto": "R$ 3.977,05 (Médio/Técnico — topo tabela RJ) + AQ e GDI",
+          "formacoes": [
+            "Ensino Médio / Técnico"
+          ]
+        },
+        "Superior": {
+          "vagasTexto": "118 vagas previstas (20 Biólogo, 4 Eng. Ambiental, 3 Florestal, 3 Sanitarista, 6 Geógrafo, 5 Geólogo, 4 Químico)",
+          "salarioInicial": 7586.88,
+          "salarioInicialTexto": "Est. R$ 7.586,88 (Analista Classe I-A, jul/2026) + AQ e aux. alim. ~R$ 964",
+          "salarioFinal": 10762.13,
+          "salarioFinalTexto": "R$ 10.762,13 (Analista Classe III-G, +30 anos) + AQ e GDI",
+          "formacoes": [
+            "Ciências Biológicas",
+            "Engenharia Ambiental",
+            "Engenharia Florestal",
+            "Engenharia Sanitária",
+            "Agronomia",
+            "Geografia",
+            "Geologia",
+            "Química",
+            "Engenharia Civil",
+            "Área Ambiental (Superior)"
+          ]
+        }
+      },
+      "formacoes": [
+        "Ensino Médio / Técnico",
+        "Ciências Biológicas",
+        "Engenharia Ambiental",
+        "Engenharia Florestal",
+        "Engenharia Sanitária",
+        "Agronomia",
+        "Geografia",
+        "Geologia",
+        "Química",
+        "Engenharia Civil",
+        "Área Ambiental (Superior)"
+      ],
+      "fonteFinal": "Caderno de Remuneração do Governo do Estado do RJ (jul/2026) + Lei Estadual nº 6.101/2011",
+      "fasePrevisto": 4,
+      "faseTexto": "Fase 4 de 4 — Banca definida / contratada",
+      "orgao": "INEA-RJ — Instituto Estadual do Ambiente",
+      "uf": "RJ",
+      "esfera": "Estadual",
+      "tipoOrgao": "SISNAMA / Ambientais",
+      "status": "Previsto",
+      "alerta": "Contrato assinado c/ FGV (08/12) — 20 vagas Biólogo + 150 totais",
+      "alertaNivel": "info",
+      "escolaridade": [
+        "Médio / Técnico",
+        "Superior"
+      ],
+      "cargos": "118 Superior (20 Biólogo, 21 Engenheiro, 4 Eng. Ambiental, 3 Florestal, 3 Sanitarista, 2 Agrônomo, 6 Geógrafo, 5 Geólogo, 4 Químico) e 32 Médio/Téc. (10 Téc. Ambiental, 6 Téc. Florestal, 3 Téc. Química)",
+      "vagasNum": 150,
+      "vagasTexto": "150 vagas previstas (118 Superior + 32 Médio/Téc.) + CR",
+      "cotas": "A confirmar no edital (legislação RJ prevê PcD, Negros/Indígenas e Hipossuficientes)",
+      "salarioInicial": 7586.88,
+      "salarioInicialTexto": "Est. R$ 2.212,06 (Médio/Téc.) · R$ 7.586,88 (Analista Classe I-A, jul/2026) + AQ",
+      "salarioFinal": 10762.13,
+      "salarioFinalTexto": "R$ 3.977,05 (Médio/Téc.) · R$ 10.762,13 (Analista Classe III-G, +30 anos) + AQ e GDI",
+      "fonteRemuneracao": "Caderno de Remuneração RJ (jul/2026) e Termo de Referência INEA-RJ",
+      "beneficios": "Auxílio-alimentação de R$ 43,82/dia (~R$ 964/mês) + Adicional de Qualificação (titularidade) + triênio + insalubridade.",
+      "banca": "FGV (contrato assinado 08/12)",
+      "inscricaoFim": null,
+      "inscricaoTexto": "A definir (edital iminente)",
+      "provaData": null,
+      "provaTexto": "Prevista para 2027",
+      "criterio": "PREVISTO: Contrato com a FGV assinado em 08/12/2026 e publicado no DOE/RJ; edital iminente.",
+      "linkPagina": "https://folha.qconcursos.com/n/concurso-inea-rj-2026-contrato-assinado",
+      "linkEdital": "",
+      "oculto": false
+    },
+    {
+      "id": "pc-to",
+      "formacoes": [
+        "Agronomia",
+        "Medicina Veterinária",
+        "Química",
+        "Engenharia Civil"
+      ],
+      "fonteFinal": "Tabela de Subsídios da Polícia Civil do Tocantins (Perito Oficial — vigente 2026)",
+      "orgao": "PC-TO — Polícia Civil do Tocantins (Perito Oficial)",
+      "uf": "TO",
+      "esfera": "Estadual",
+      "tipoOrgao": "Perícia / Polícia",
+      "status": "Edital Aberto",
+      "alerta": "Edital publicado (17/12)! Atenção: sem vaga p/ Biologia ou Eng. Ambiental",
+      "alertaNivel": "alerta",
+      "escolaridade": [
+        "Superior"
+      ],
+      "cargos": "Perito Oficial (60 vagas em 9 áreas: Área 4 Agronomia/Vet./Zoologia/Zootecnia; Área 6 Química/Eng. Química/Farmácia/Bioquímica; Área 7 Eng. Civil/Arq.; Área 14 Medicina Legal [40]). Não abriu área para Biologia nem Eng. Ambiental (Oficial Investigador: 323 vagas qualquer graduação, R$ 7.917,97).",
+      "vagasNum": 60,
+      "vagasTexto": "60 vagas Perito Oficial (452 no concurso PC-TO)",
+      "cotas": "10% PcD, 10% negros, 5% indígenas e 5% quilombolas (Lei Est. 4.344/2023)",
+      "salarioInicial": 17694.68,
+      "salarioInicialTexto": "R$ 17.694,68 (Perito Oficial — 40h; Edital nº 1 de 17/12/2026)",
+      "salarioFinal": 35272.59,
+      "salarioFinalTexto": "R$ 35.272,59+ (Perito Oficial 3ª Classe final / Classe Especial)",
+      "fonteRemuneracao": "Confirmado no Edital nº 1 – PCTO – Perito Oficial (17/12/2026, Cebraspe)",
+      "beneficios": "Subsídio da carreira pericial estadual (40h); exige CNH B; provas em Araguaína, Gurupi e Palmas (múltipla escolha A–E sem desconto por erro).",
+      "banca": "Cebraspe",
+      "inscricaoFim": "2027-02-01",
+      "inscricaoTexto": "11/01/2027 a 01/02/2027 (taxa R$ 300)",
+      "provaData": "2027-04-18",
+      "provaTexto": "18/04/2027 (manhã — Araguaína, Gurupi e Palmas)",
+      "criterio": "EDITAL ABERTO: Edital nº 1 – PCTO – Perito Oficial publicado em 17/12/2026 pelo Cebraspe.",
+      "linkPagina": "https://mapaconcursos.com.br/concurso-perito-criminal-tocantins/",
+      "linkEdital": "https://cdn.cebraspe.org.br/concursos/PC_TO_26_PERITO/arquivos/5B46BD0C85FBBD319FACFE58AEBAC009065AE179F87723B194C9443386D1DF21.html",
+      "oculto": true
+    },
+    {
+      "id": "pci-es",
+      "porNivel": {
+        "Médio / Técnico": {
+          "vagasTexto": "160 vagas (Assistente de Perícia)",
+          "salarioInicial": 3955.95,
+          "salarioInicialTexto": "R$ 3.955,95 (Assistente de Perícia — LC 1.137/2026)",
+          "salarioFinal": 7938.66,
+          "salarioFinalTexto": "R$ 7.938,66 (Assistente — Categoria Especial)",
+          "formacoes": [
+            "Ensino Médio / Técnico"
+          ]
+        },
+        "Superior": {
+          "vagasTexto": "80 vagas (Perito Oficial Criminal)",
+          "salarioInicial": 10159.77,
+          "salarioInicialTexto": "R$ 10.159,77 (Perito 3ª Cat. — LC 1.137/2026)",
+          "salarioFinal": 20388.23,
+          "salarioFinalTexto": "R$ 20.388,23 (Perito — Categoria Especial)",
+          "formacoes": [
+            "Ciências Biológicas",
+            "Engenharias",
+            "Química"
+          ]
+        }
+      },
+      "formacoes": [
+        "Ensino Médio / Técnico",
+        "Ciências Biológicas",
+        "Engenharias",
+        "Química"
+      ],
+      "fonteFinal": "Lei Complementar ES nº 1.137/2026 (Anexo VIII — vigência desde 01/12/2026)",
+      "fasePrevisto": 2,
+      "faseTexto": "Fase 2 de 4 — Autorização assinada",
+      "orgao": "PCI-ES — Polícia Científica do Espírito Santo",
+      "uf": "ES",
+      "esfera": "Estadual",
+      "tipoOrgao": "Perícia / Polícia",
+      "status": "Previsto",
+      "alerta": "Autorizado (29/10/2026) — 80 vagas Perito",
+      "alertaNivel": "info",
+      "escolaridade": [
+        "Médio / Técnico",
+        "Superior"
+      ],
+      "cargos": "Perito Oficial Criminal (80 vagas — aceita Ciências Biológicas, Engenharias, Química, etc.) e Assistente de Perícia (160 vagas)",
+      "vagasNum": 280,
+      "vagasTexto": "280 vagas (80 Perito Criminal + 160 Assistente + 40 Médico-Legista)",
+      "cotas": "A confirmar no edital",
+      "salarioInicial": 10159.77,
+      "salarioInicialTexto": "R$ 3.955,95 (Assistente) · R$ 10.159,77 (Perito 3ª Cat.)",
+      "salarioFinal": 20388.23,
+      "salarioFinalTexto": "R$ 7.938,66 (Assistente) · R$ 20.388,23 (Perito — Categoria Especial)",
+      "fonteRemuneracao": "Tabela LC nº 1.137/2026 vigente desde 01/12/2026",
+      "beneficios": "Subsídio inicial R$ 10.159,77 + adicionais (~R$ 2.000 entre insalubridade, auxílio-alimentação e escala especial). Bolsa de 50% no curso de formação.",
+      "banca": "A definir",
+      "inscricaoFim": null,
+      "inscricaoTexto": "A definir (comissão em formação)",
+      "provaData": null,
+      "provaTexto": "Prevista para 2027",
+      "criterio": "PREVISTO: Autorização assinada pelo Governador (E-Docs 29/10/2026) + vagas confirmadas pela PCIES (18/11/2026) + Orçamento 2027.",
+      "linkPagina": "https://mapaconcursos.com.br/concurso-perito-criminal-espirito-santo/",
+      "linkEdital": "",
+      "oculto": false
+    },
+    {
+      "id": "sema-ba",
+      "porNivel": {
+        "Médio / Técnico": {
+          "vagasTexto": "50 vagas previstas (Técnico)",
+          "formacoes": [
+            "Ensino Médio / Técnico"
+          ]
+        },
+        "Superior": {
+          "vagasTexto": "60 vagas previstas (Especialista)",
+          "formacoes": [
+            "Área Ambiental (Superior)"
+          ]
+        }
+      },
+      "formacoes": [
+        "Ensino Médio / Técnico",
+        "Área Ambiental (Superior)"
+      ],
+      "fonteFinal": "Portal da Transparência do Estado da Bahia (faixa bruta com gratificações e progressões)",
+      "fasePrevisto": 3,
+      "faseTexto": "Fase 3 de 4 — Comissão organizadora definida",
+      "orgao": "SEMA-BA — Secretaria de Meio Ambiente da Bahia",
+      "uf": "BA",
+      "esfera": "Estadual",
+      "tipoOrgao": "SISNAMA / Ambientais",
+      "status": "Previsto",
+      "alerta": "Comissão formada — forte progressão na Transparência",
+      "alertaNivel": "info",
+      "escolaridade": [
+        "Médio / Técnico",
+        "Superior"
+      ],
+      "cargos": "Especialista em Meio Ambiente e Recursos Hídricos (60) e Técnico em Meio Ambiente e Recursos Hídricos (50)",
+      "vagasNum": 110,
+      "vagasTexto": "110 vagas previstas (60 Superior + 50 Técnico)",
+      "cotas": "A confirmar no edital (legislação BA)",
+      "salarioInicial": 4980.38,
+      "salarioInicialTexto": "Est. R$ 4.980,38 (inicial base na Transparência BA)",
+      "salarioFinal": 24290.81,
+      "salarioFinalTexto": "Até R$ 24.290,81 (topo observado no Portal da Transparência BA c/ gratificações)",
+      "fonteRemuneracao": "Estimativa via Portal da Transparência da Bahia",
+      "beneficios": "Gratificação de Atividade Ambiental, adicional de incentivo à qualificação/titularidade e auxílios estaduais.",
+      "banca": "A definir",
+      "inscricaoFim": null,
+      "inscricaoTexto": "A definir",
+      "provaData": null,
+      "provaTexto": "Prevista para 2027",
+      "criterio": "PREVISTO: Comissão organizadora oficialmente formada.",
+      "linkPagina": "https://concursos.estrategia.com/portal/concursos-ambientais/",
+      "linkEdital": "",
+      "oculto": false
+    },
+    {
+      "id": "ibram-df",
+      "porNivel": {
+        "Médio / Técnico": {
+          "vagasTexto": "9 vagas autorizadas (Técnico) + CR",
+          "salarioInicial": 7122.26,
+          "salarioInicialTexto": "R$ 7.122,26 (Técnico de Atividades do Meio Ambiente)",
+          "salarioFinal": 8933.05,
+          "salarioFinalTexto": "R$ 8.933,05 (Técnico — topo tabela DF)",
+          "formacoes": [
+            "Ensino Médio / Técnico"
+          ]
+        },
+        "Superior": {
+          "vagasTexto": "91 vagas autorizadas (Analista) + CR",
+          "salarioInicial": 11433.75,
+          "salarioInicialTexto": "R$ 11.433,75 (Analista de Atividades do Meio Ambiente)",
+          "salarioFinal": 14340.69,
+          "salarioFinalTexto": "R$ 14.340,69 (Analista — topo tabela DF)",
+          "formacoes": [
+            "Área Ambiental (Superior)"
+          ]
+        }
+      },
+      "formacoes": [
+        "Ensino Médio / Técnico",
+        "Área Ambiental (Superior)"
+      ],
+      "fonteFinal": "Tabela da Carreira Atividades do Meio Ambiente do GDF (ref. out/2026)",
+      "fasePrevisto": 3,
+      "faseTexto": "Fase 3 de 4 — Comissão organizadora definida",
+      "orgao": "IBRAM-DF — Instituto Brasília Ambiental",
+      "uf": "DF",
+      "esfera": "Estadual",
+      "tipoOrgao": "SISNAMA / Ambientais",
+      "status": "Previsto",
+      "alerta": "Autorizado (15/10) + Comissão formada (21/10/2026)",
+      "alertaNivel": "info",
+      "escolaridade": [
+        "Médio / Técnico",
+        "Superior"
+      ],
+      "cargos": "Analista de Atividades do Meio Ambiente (91 vagas) e Técnico de Atividades do Meio Ambiente (9 vagas)",
+      "vagasNum": 100,
+      "vagasTexto": "100 vagas autorizadas (91 Analista + 9 Técnico) + CR",
+      "cotas": "A confirmar no edital (legislação DF: PcD, Negros, Hipossuficientes)",
+      "salarioInicial": 11433.75,
+      "salarioInicialTexto": "R$ 7.122,26 (Técnico) · R$ 11.433,75 (Analista)",
+      "salarioFinal": 14340.69,
+      "salarioFinalTexto": "R$ 8.933,05 (Técnico) · R$ 14.340,69 (Analista — topo tabela DF)",
+      "fonteRemuneracao": "Tabela de Carreira Atividades do Meio Ambiente DF (out/2026)",
+      "beneficios": "Gratificação por Execução de Políticas Ambientais (GEPA), Gratificação de Titulação (pós, mestrado, doutorado) e auxílio-alimentação do GDF.",
+      "banca": "Em escolha (edital previsto até abr/2027)",
+      "inscricaoFim": null,
+      "inscricaoTexto": "Previsão de edital até 15/04/2027",
+      "provaData": null,
+      "provaTexto": "Prevista para 2027",
+      "criterio": "PREVISTO: Autorizado em 15/10/2026 + Comissão formada em 21/10/2026 para contratação de banca.",
+      "linkPagina": "https://blog.grancursosonline.com.br/concurso-ibram-df/",
+      "linkEdital": "",
+      "oculto": false
+    },
+    {
+      "id": "campinas-sp",
+      "porNivel": {
+        "Médio / Técnico": {
+          "salarioInicial": 3554.9,
+          "salarioInicialTexto": "Est. R$ 3.554,90 (Médio — Agente de Controle Ambiental)",
+          "formacoes": [
+            "Ensino Médio / Técnico"
+          ]
+        },
+        "Superior": {
+          "salarioInicial": 9981.09,
+          "salarioInicialTexto": "Est. R$ 9.981,09 (Superior — Eng. Ambiental / Especialista)",
+          "formacoes": [
+            "Engenharia Ambiental",
+            "Área Ambiental (Superior)"
+          ]
+        }
+      },
+      "formacoes": [
+        "Ensino Médio / Técnico",
+        "Engenharia Ambiental",
+        "Área Ambiental (Superior)"
+      ],
+      "fonteFinal": "Aguarda publicação do edital FCC / consultar Portal da Transparência da Prefeitura de Campinas",
+      "fasePrevisto": 4,
+      "faseTexto": "Fase 4 de 4 — Banca definida / contratada",
+      "orgao": "Prefeitura de Campinas (SP) — Área Ambiental",
+      "uf": "SP",
+      "esfera": "Municipal / Consórcio",
+      "tipoOrgao": "SISNAMA / Ambientais",
+      "status": "Previsto",
+      "alerta": "Banca FCC definida",
+      "alertaNivel": "info",
+      "escolaridade": [
+        "Médio / Técnico",
+        "Superior"
+      ],
+      "cargos": "Engenheiro Ambiental, Especialista em Meio Ambiente e Agente de Controle Ambiental",
+      "vagasNum": 18,
+      "vagasTexto": "18 vagas previstas",
+      "cotas": "A confirmar no edital",
+      "salarioInicial": 9981.09,
+      "salarioInicialTexto": "Est. R$ 3.554,90 (Médio) · R$ 9.981,09 (Superior)",
+      "salarioFinal": null,
+      "salarioFinalTexto": "A confirmar no Plano de Cargos de Campinas / Portal da Transparência Municipal",
+      "fonteRemuneracao": "Estimativa via Prefeitura de Campinas / Portal da Transparência",
+      "beneficios": "Auxílio-refeição/alimentação municipal e plano de carreira estatutário.",
+      "banca": "FCC (definida)",
+      "inscricaoFim": null,
+      "inscricaoTexto": "A definir",
+      "provaData": null,
+      "provaTexto": "Prevista para 2027",
+      "criterio": "PREVISTO: Banca organizadora (FCC) oficialmente definida.",
+      "linkPagina": "https://concursos.estrategia.com/portal/concursos-ambientais/",
+      "linkEdital": "",
+      "oculto": false
+    },
+    {
+      "id": "semas-pa",
+      "porNivel": {
+        "Médio / Técnico": {
+          "salarioInicial": 1337.05,
+          "salarioInicialTexto": "Est. R$ 1.337,05 (Médio — Assistente Ambiental)",
+          "formacoes": [
+            "Ensino Médio / Técnico"
+          ]
+        },
+        "Superior": {
+          "salarioInicial": 6871.37,
+          "salarioInicialTexto": "Est. R$ 6.871,37 (Superior — Técnico em Gestão de Meio Ambiente)",
+          "formacoes": [
+            "Área Ambiental (Superior)"
+          ]
+        }
+      },
+      "formacoes": [
+        "Ensino Médio / Técnico",
+        "Área Ambiental (Superior)"
+      ],
+      "fonteFinal": "PCCR Estadual PA (vencimento base final) + Lei Estadual nº 10.007/2023 (GDGA)",
+      "fasePrevisto": 1,
+      "faseTexto": "Fase 1 de 4 — Previsão em LDO/LOA / Anúncio oficial",
+      "orgao": "SEMAS-PA — Sec. de Meio Ambiente e Sustentabilidade",
+      "uf": "PA",
+      "esfera": "Estadual",
+      "tipoOrgao": "SISNAMA / Ambientais",
+      "status": "Previsto",
+      "alerta": "Anunciado pelo governo — 479 vagas",
+      "alertaNivel": "info",
+      "escolaridade": [
+        "Médio / Técnico",
+        "Superior"
+      ],
+      "cargos": "Técnico em Gestão de Meio Ambiente, Assistente Ambiental e diversos cargos técnicos",
+      "vagasNum": 479,
+      "vagasTexto": "479 vagas previstas",
+      "cotas": "A confirmar no edital",
+      "salarioInicial": 6871.37,
+      "salarioInicialTexto": "Est. R$ 1.337,05 (Médio) · R$ 6.871,37 (Superior)",
+      "salarioFinal": 4104.98,
+      "salarioFinalTexto": "R$ 4.104,98 (vencimento básico final de tabela, antes de escolaridade 80% e GDGA R$ 12,15/pt)",
+      "fonteRemuneracao": "Último edital (2023) e Portal da Transparência PA",
+      "beneficios": "Gratificação de escolaridade (80% superior no PA), auxílio-alimentação e adicionais estaduais.",
+      "banca": "A definir",
+      "inscricaoFim": null,
+      "inscricaoTexto": "A definir",
+      "provaData": null,
+      "provaTexto": "Prevista para 2027",
+      "criterio": "PREVISTO: Concurso oficialmente anunciado pelo Governo do Pará com 479 vagas.",
+      "linkPagina": "https://concursos.estrategia.com/portal/concursos-ambientais/",
+      "linkEdital": "",
+      "oculto": false
+    },
+    {
+      "id": "mp-sp",
+      "formacoes": [
+        "Engenharia Ambiental",
+        "Ciências Biológicas",
+        "Geologia"
+      ],
+      "fonteFinal": "Portal da Transparência do Ministério Público de São Paulo (estimativa de progressão + auxílios)",
+      "fasePrevisto": 2,
+      "faseTexto": "Fase 2 de 4 — Autorização assinada",
+      "orgao": "MP-SP — Ministério Público de São Paulo (Analista de Promotoria)",
+      "uf": "SP",
+      "esfera": "Estadual",
+      "tipoOrgao": "Legislativo / MP / Tribunais",
+      "status": "Previsto",
+      "alerta": "Cargo Oculto — Autorizado (20/10/2026)",
+      "alertaNivel": "info",
+      "escolaridade": [
+        "Superior"
+      ],
+      "cargos": "Analista de Promotoria I e II (atenção às especialidades técnicas de apoio a Promotorias de Meio Ambiente: Eng. Ambiental, Biólogo, Geólogo)",
+      "vagasNum": 20,
+      "vagasTexto": "20 imediatas + CR (3 seleções autorizadas)",
+      "cotas": "A confirmar no edital (MP-SP)",
+      "salarioInicial": 9000,
+      "salarioInicialTexto": "Est. inicial ~R$ 9.000,00 (Analista de Promotoria I/II)",
+      "salarioFinal": 14000,
+      "salarioFinalTexto": "Est. ~R$ 14.000,00+ (progressões + auxílios no Portal da Transparência MP-SP)",
+      "fonteRemuneracao": "Estimativa via Portal da Transparência MP-SP",
+      "beneficios": "Auxílio-alimentação, auxílio-saúde e adicional de qualificação previstos na carreira do MP-SP.",
+      "banca": "A definir",
+      "inscricaoFim": null,
+      "inscricaoTexto": "A definir",
+      "provaData": null,
+      "provaTexto": "Prevista para 2027",
+      "criterio": "PREVISTO: Três seleções oficialmente autorizadas em 20/10/2026 (Avisos nº 840, 842 e 850/2026-PGJ).",
+      "linkPagina": "https://www.novaconcursos.com.br/portal/noticias/concursos-previstos-abertos/",
+      "linkEdital": "",
+      "oculto": true
+    },
+    {
+      "id": "cmsp-sp",
+      "porNivel": {
+        "Médio / Técnico": {
+          "formacoes": [
+            "Ensino Médio / Técnico"
+          ]
+        },
+        "Superior": {
+          "formacoes": [
+            "Engenharia Ambiental",
+            "Ciências Biológicas",
+            "Área Ambiental (Superior)"
+          ]
+        }
+      },
+      "formacoes": [
+        "Ensino Médio / Técnico",
+        "Engenharia Ambiental",
+        "Ciências Biológicas",
+        "Área Ambiental (Superior)"
+      ],
+      "fonteFinal": "Portal da Transparência da Câmara Municipal de São Paulo (ref. legislativo municipal SP)",
+      "fasePrevisto": 4,
+      "faseTexto": "Fase 4 de 4 — Banca definida / contratada",
+      "orgao": "Câmara Municipal de São Paulo (CMSP)",
+      "uf": "SP",
+      "esfera": "Municipal / Consórcio",
+      "tipoOrgao": "Legislativo / MP / Tribunais",
+      "status": "Previsto",
+      "alerta": "Cargo Oculto — Banca FGV definida",
+      "alertaNivel": "info",
+      "escolaridade": [
+        "Médio / Técnico",
+        "Superior"
+      ],
+      "cargos": "Consultor Técnico Legislativo e Técnico Legislativo (monitorar especialidades de Meio Ambiente, Política Urbana, Eng. Ambiental e Biologia)",
+      "vagasNum": 0,
+      "vagasTexto": "A definir no edital FGV",
+      "cotas": "A confirmar no edital (legislação municipal SP)",
+      "salarioInicial": 10000,
+      "salarioInicialTexto": "Est. inicial ~R$ 10.000,00+ (carreira legislativa municipal SP)",
+      "salarioFinal": 22000,
+      "salarioFinalTexto": "Est. ~R$ 22.000,00+ no topo da carreira legislativa da CMSP",
+      "fonteRemuneracao": "Estimativa via Portal da Transparência da CMSP",
+      "beneficios": "Adicional de qualificação/titularidade, auxílio-alimentação e auxílio-saúde típicos do Poder Legislativo.",
+      "banca": "FGV (definida)",
+      "inscricaoFim": null,
+      "inscricaoTexto": "Edital aguardado para 2026/2027",
+      "provaData": null,
+      "provaTexto": "Prevista para 2027",
+      "criterio": "PREVISTO: Banca organizadora (FGV) oficialmente definida para o concurso da Câmara Municipal de São Paulo.",
+      "linkPagina": "https://www.concurso.app/blog/concursos-legislativos-2027-assembleias-e-camaras-ja-se-movi-mwy2h61h",
+      "linkEdital": "",
+      "oculto": true
+    },
+    {
+      "id": "aleac-ac",
+      "porNivel": {
+        "Médio / Técnico": {
+          "salarioInicial": 5347,
+          "salarioInicialTexto": "R$ 5.347,00 (Técnico Legislativo — Lei Est. 4.820/2026)",
+          "formacoes": [
+            "Ensino Médio / Técnico"
+          ]
+        },
+        "Superior": {
+          "salarioInicial": 7553,
+          "salarioInicialTexto": "R$ 7.553,00 (Analista Legislativo — Lei Est. 4.820/2026)",
+          "formacoes": [
+            "Qualquer Graduação"
+          ]
+        }
+      },
+      "formacoes": [
+        "Ensino Médio / Técnico",
+        "Qualquer Graduação"
+      ],
+      "fonteFinal": "Lei Estadual AC nº 4.820/2026 (Novo PCCR da ALEAC — adicionais de titulação 15% mestrado / 20% doutorado)",
+      "fasePrevisto": 4,
+      "faseTexto": "Fase 4 de 4 — Banca definida / contratada",
+      "orgao": "ALEAC — Assembleia Legislativa do Estado do Acre",
+      "uf": "AC",
+      "esfera": "Estadual",
+      "tipoOrgao": "Legislativo / MP / Tribunais",
+      "status": "Previsto",
+      "alerta": "Cargo Oculto — IDECAN contratado (16 + 16 CR Analista qualquer área)",
+      "alertaNivel": "info",
+      "escolaridade": [
+        "Médio / Técnico",
+        "Superior"
+      ],
+      "cargos": "Analista Legislativo — Área Geral (16 vagas + 16 CR, qualquer graduação), Polícia Legislativa (8+8 CR, qualquer graduação) e Técnico Legislativo (Médio)",
+      "vagasNum": 100,
+      "vagasTexto": "50 imediatas + 50 CR",
+      "cotas": "A confirmar no edital (legislação AC)",
+      "salarioInicial": 7553,
+      "salarioInicialTexto": "R$ 5.347,00 (Técnico) · R$ 7.553,00 (Analista — Lei 4.820/2026)",
+      "salarioFinal": null,
+      "salarioFinalTexto": "PCCR Lei 4.820/2026 + Adicional de Titulação (+15% mestrado, +20% doutorado)",
+      "fonteRemuneracao": "Confirmado na Lei Estadual nº 4.820/2026 e Termo de Referência ALEAC",
+      "beneficios": "Adicional de titulação (15% mestrado / 20% doutorado), auxílio-saúde, auxílio-bolsa de estudos e provas em Rio Branco e Cruzeiro do Sul.",
+      "banca": "IDECAN (contratada)",
+      "inscricaoFim": null,
+      "inscricaoTexto": "Edital aguardado para 2026/2027",
+      "provaData": null,
+      "provaTexto": "Prevista para 2027",
+      "criterio": "PREVISTO: Contrato assinado com o IDECAN para 50 vagas imediatas + 50 CR.",
+      "linkPagina": "https://blog.grancursosonline.com.br/concurso-aleac/",
+      "linkEdital": "",
+      "oculto": true
+    },
+    {
+      "id": "femarh-rr",
+      "formacoes": [
+        "Ensino Médio / Técnico"
+      ],
+      "fonteFinal": "Portal da Transparência FEMARH-RR (transparencia.femarh.rr.gov.br — aguarda detalhamento no edital)",
+      "fasePrevisto": 2,
+      "faseTexto": "Fase 2 de 4 — Autorização assinada",
+      "orgao": "FEMARH-RR — Fundação Estadual de Meio Ambiente e Rec. Hídricos",
+      "uf": "RR",
+      "esfera": "Estadual",
+      "tipoOrgao": "SISNAMA / Ambientais",
+      "status": "Previsto",
+      "alerta": "Autorizado após 20 anos",
+      "alertaNivel": "info",
+      "escolaridade": [
+        "Médio / Técnico"
+      ],
+      "cargos": "Cargos de nível médio na área ambiental e de recursos hídricos (a detalhar no edital)",
+      "vagasNum": 20,
+      "vagasTexto": "20 vagas autorizadas",
+      "cotas": "A confirmar no edital",
+      "salarioInicial": 3000,
+      "salarioInicialTexto": "A definir (est. inicial nível médio RR ~R$ 3.000)",
+      "salarioFinal": null,
+      "salarioFinalTexto": "A confirmar na publicação do edital / tabela estadual RR",
+      "fonteRemuneracao": "Estimativa preliminar — aguarda publicação do edital / tabela RR",
+      "beneficios": "Benefícios estatutários do Estado de Roraima.",
+      "banca": "Em definição",
+      "inscricaoFim": null,
+      "inscricaoTexto": "A definir",
+      "provaData": null,
+      "provaTexto": "Prevista para 2027",
+      "criterio": "PREVISTO: Concurso oficialmente autorizado pelo Governo de Roraima (banca em definição).",
+      "linkPagina": "https://concursos.estrategia.com/portal/concursos-ambientais/",
+      "linkEdital": "",
+      "oculto": false
+    },
+    {
+      "id": "mma-federal",
+      "formacoes": [
+        "Área Ambiental (Superior)"
+      ],
+      "fonteFinal": "Lei Federal nº 10.410/2002 + Tabela de Remuneração MGI nº 90 (Carreira Especialista em Meio Ambiente 2026)",
+      "orgao": "MMA — Ministério do Meio Ambiente e Mudança do Clima",
+      "uf": "DF / Nacional",
+      "esfera": "Federal",
+      "tipoOrgao": "SISNAMA / Ambientais",
+      "status": "Provável",
+      "alerta": "400 vagas solicitadas ao MGI",
+      "alertaNivel": "info",
+      "escolaridade": [
+        "Superior"
+      ],
+      "cargos": "Analista Ambiental (nível superior)",
+      "vagasNum": 400,
+      "vagasTexto": "400 vagas solicitadas",
+      "cotas": "Lei Federal: 30% grupos étnico-raciais (Lei 15.142/2025) + PcD",
+      "salarioInicial": 9736,
+      "salarioInicialTexto": "R$ 9.736,00 (Classe A, Padrão I — R$ 10.736 c/ aux. alimentação)",
+      "salarioFinal": 17172,
+      "salarioFinalTexto": "R$ 17.172,00 (Classe Especial, Padrão V — R$ 18.172 c/ aux. alimentação + GQ até 22,32%)",
+      "fonteRemuneracao": "Tabela Carreira Especialista em Meio Ambiente (Lei 10.410/2002 — ref. 2026)",
+      "beneficios": "Auxílio-alimentação federal (R$ 1.000) + Gratificação de Qualificação (GQ: 7,44% / 14,85% / 22,32% por titulação) + GDAEM.",
+      "banca": "A definir (última: Cebraspe)",
+      "inscricaoFim": null,
+      "inscricaoTexto": "Aguarda autorização do MGI",
+      "provaData": null,
+      "provaTexto": "Horizonte 2027/2028",
+      "criterio": "PROVÁVEL: Validade do último concurso (98 vagas, Cebraspe) encerrada + pedido formal de 400 vagas protocolado.",
+      "linkPagina": "https://concursos.estrategia.com/portal/concursos-ambientais/",
+      "linkEdital": "",
+      "oculto": false
+    },
+    {
+      "id": "naturatins-to",
+      "porNivel": {
+        "Médio / Técnico": {
+          "salarioInicial": 2789.38,
+          "salarioInicialTexto": "R$ 2.789,38 (Fiscal Ambiental — MP 15/2026)",
+          "salarioFinal": 4543,
+          "salarioFinalTexto": "R$ 4.543,00+ (Fiscal Ambiental — topo MP 15/2026)",
+          "formacoes": [
+            "Ensino Médio / Técnico"
+          ]
+        },
+        "Superior": {
+          "salarioInicial": 5741.68,
+          "salarioInicialTexto": "R$ 5.741,68 (Inspetor de Recursos Naturais — Ref. A)",
+          "salarioFinal": 8915.73,
+          "salarioFinalTexto": "R$ 8.915,73 (Inspetor — Ref. L, MP 15/2026)",
+          "formacoes": [
+            "Área Ambiental (Superior)"
+          ]
+        }
+      },
+      "formacoes": [
+        "Ensino Médio / Técnico",
+        "Área Ambiental (Superior)"
+      ],
+      "fonteFinal": "Medida Provisória TO nº 15/2026 publicada no DOE/TO de 27/03/2026 (Referência L)",
+      "orgao": "NATURATINS — Instituto Natureza do Tocantins",
+      "uf": "TO",
+      "esfera": "Estadual",
+      "tipoOrgao": "SISNAMA / Ambientais",
+      "status": "Provável",
+      "alerta": "Carreira reestruturada pela MP nº 15/2026",
+      "alertaNivel": "info",
+      "escolaridade": [
+        "Médio / Técnico",
+        "Superior"
+      ],
+      "cargos": "Inspetor de Recursos Naturais (Superior), Fiscal Ambiental e Guarda-Parque (Médio)",
+      "vagasNum": 0,
+      "vagasTexto": "A definir (déficit de fiscalização)",
+      "cotas": "A confirmar no edital",
+      "salarioInicial": 5741.68,
+      "salarioInicialTexto": "R$ 2.789,38 (Fiscal Ambiental) · R$ 5.741,68 (Inspetor — Ref. A)",
+      "salarioFinal": 8915.73,
+      "salarioFinalTexto": "R$ 4.543,00+ (Fiscal) · R$ 8.915,73 (Inspetor — Ref. L, MP 15/2026)",
+      "fonteRemuneracao": "MP nº 15/2026 publicada no DOE/TO (27/03/2026) — vigência 01/04/2026",
+      "beneficios": "Tabela salarial recentemente reestruturada para valorização do quadro efetivo ambiental do Tocantins.",
+      "banca": "A definir",
+      "inscricaoFim": null,
+      "inscricaoTexto": "Sem autorização formal publicada",
+      "provaData": null,
+      "provaTexto": "Horizonte 2027",
+      "criterio": "PROVÁVEL: Reestruturação recente do PCCR (MP 15/2026) aliada à necessidade urgente de recomposição da fiscalização.",
+      "linkPagina": "https://blog.grancursosonline.com.br/concurso-naturatins/",
+      "linkEdital": "",
+      "oculto": false
+    },
+    {
+      "id": "petrobras",
+      "porNivel": {
+        "Médio / Técnico": {
+          "salarioInicial": 6638.64,
+          "salarioInicialTexto": "R$ 6.638,64 (Técnico Ambiental/Segurança — ACT 2026)",
+          "salarioFinal": 13000,
+          "salarioFinalTexto": "> R$ 13.000 (Técnico Sênior/Master)",
+          "formacoes": [
+            "Ensino Médio / Técnico"
+          ]
+        },
+        "Superior": {
+          "salarioInicial": 15200.52,
+          "salarioInicialTexto": "R$ 15.200,52 (Superior — Eng. Ambiental / Meio Ambiente)",
+          "salarioFinal": 40000,
+          "salarioFinalTexto": "> R$ 40.000 (Superior Master 825A–832B; > R$ 60 mil offshore)",
+          "formacoes": [
+            "Engenharia Ambiental",
+            "Área Ambiental (Superior)"
+          ]
+        }
+      },
+      "formacoes": [
+        "Ensino Médio / Técnico",
+        "Engenharia Ambiental",
+        "Área Ambiental (Superior)"
+      ],
+      "fonteFinal": "Tabela Salarial Interna Petrobras — PCR/ACT 2026 (Níveis Júnior 806 a Master 832B)",
+      "orgao": "Petrobras — Petróleo Brasileiro S.A. (Ênfases Ambientais)",
+      "uf": "Nacional",
+      "esfera": "Federal",
+      "tipoOrgao": "Estatais (CLT)",
+      "status": "Provável",
+      "alerta": "Cesgranrio contratada até 07/2028; Superior vencido",
+      "alertaNivel": "info",
+      "escolaridade": [
+        "Médio / Técnico",
+        "Superior"
+      ],
+      "cargos": "Ênfases de Engenharia Ambiental, Meio Ambiente (Superior) e Técnico Ambiental/Segurança (Técnico)",
+      "vagasNum": 1000,
+      "vagasTexto": "A definir (histórico > 1.000 vagas gerais)",
+      "cotas": "Cotas raciais e PcD conforme legislação federal das estatais",
+      "salarioInicial": 15200.52,
+      "salarioInicialTexto": "R$ 6.638,64 (Técnico) · R$ 15.200,52 (Superior)",
+      "salarioFinal": 40000,
+      "salarioFinalTexto": "> R$ 13.000 (Técnico Sênior/Master) · > R$ 40.000 (Superior Master 825A–832B; > R$ 60 mil offshore)",
+      "fonteRemuneracao": "Últimos editais Petrobras (PSP 2021 e PSP 2023.2) e tabela ACT 2026",
+      "beneficios": "Vale-Refeição/Alimentação R$ 2.083,85/mês + Vale-Mercado R$ 400 + Vale-Ceia + PLR anual + Petros + AMS.",
+      "banca": "Cesgranrio (contrato até 07/2028)",
+      "inscricaoFim": null,
+      "inscricaoTexto": "Diretoria informou sem PSP aprovado no momento (nov/2026)",
+      "provaData": null,
+      "provaTexto": "Horizonte 2027/2028",
+      "criterio": "PROVÁVEL: Contrato vigente com Cesgranrio até 07/2028 + PSP Superior 2021 vencido em 05/2024 + PSP Técnico 2023.2 vence em 17/06/2027.",
+      "linkPagina": "https://concursos.estrategia.com/portal/concurso-petrobras/",
+      "linkEdital": "",
+      "oculto": false
+    },
+    {
+      "id": "icmbio-federal",
+      "formacoes": [
+        "Área Ambiental (Superior)"
+      ],
+      "fonteFinal": "Lei Federal nº 10.410/2002 + Tabela de Remuneração MGI nº 90 (Classe Especial, Padrão V — 2026)",
+      "orgao": "ICMBio — Instituto Chico Mendes de Conservação da Biodiversidade",
+      "uf": "Nacional",
+      "esfera": "Federal",
+      "tipoOrgao": "SISNAMA / Ambientais",
+      "status": "Provável",
+      "alerta": "Pedido enviado ao MGI p/ 2027; validade expira em 01/07/2027",
+      "alertaNivel": "info",
+      "escolaridade": [
+        "Superior"
+      ],
+      "cargos": "Analista Ambiental e Analista Administrativo",
+      "vagasNum": 0,
+      "vagasTexto": "A definir (pedido protocolado no MGI)",
+      "cotas": "Cotas federais (PcD e grupos étnico-raciais)",
+      "salarioInicial": 9736,
+      "salarioInicialTexto": "R$ 9.736,00 (Classe A, Padrão I — R$ 10.736 c/ aux. alimentação)",
+      "salarioFinal": 17172,
+      "salarioFinalTexto": "R$ 17.172,00 (Classe Especial, Padrão V — R$ 18.172 c/ aux. alimentação + GQ até 22,32%)",
+      "fonteRemuneracao": "Tabela Carreira Especialista em Meio Ambiente (Lei 10.410/2002 — ref. 2026)",
+      "beneficios": "Auxílio-alimentação federal (R$ 1.000) + Gratificação de Qualificação (GQ: 7,44% / 14,85% / 22,32%) + GDAEM.",
+      "banca": "A definir (última: Cebraspe)",
+      "inscricaoFim": null,
+      "inscricaoTexto": "Pedido ICMBio protocolado ao MGI p/ Orçamento 2027",
+      "provaData": null,
+      "provaTexto": "Horizonte pós-2º sem/2027",
+      "criterio": "PROVÁVEL: Validade improrrogável do concurso atual do ICMBio expira em 01/07/2027 e pedido de novo edital foi enviado ao MGI.",
+      "linkPagina": "https://notamaxima.app.br/noticias/concurso-icmbio-validade-2027-novo-concurso",
+      "linkEdital": "",
+      "oculto": false
+    },
+    {
+      "id": "ibama-federal",
+      "formacoes": [
+        "Área Ambiental (Superior)"
+      ],
+      "fonteFinal": "Lei Federal nº 10.410/2002 + Tabela de Remuneração MGI nº 90 (Classe Especial, Padrão V — 2026)",
+      "orgao": "IBAMA — Instituto Brasileiro do Meio Ambiente",
+      "uf": "Nacional",
+      "esfera": "Federal",
+      "tipoOrgao": "SISNAMA / Ambientais",
+      "status": "Provável",
+      "alerta": "Concurso atual vigente até 08/2027",
+      "alertaNivel": "info",
+      "escolaridade": [
+        "Superior"
+      ],
+      "cargos": "Analista Ambiental e Analista Administrativo",
+      "vagasNum": 0,
+      "vagasTexto": "A definir (depende das convocações do CR atual)",
+      "cotas": "Cotas federais (PcD e grupos étnico-raciais)",
+      "salarioInicial": 9736,
+      "salarioInicialTexto": "R$ 9.736,00 (Classe A, Padrão I — R$ 10.736 c/ aux. alimentação)",
+      "salarioFinal": 17172,
+      "salarioFinalTexto": "R$ 17.172,00 (Classe Especial, Padrão V — R$ 18.172 c/ aux. alimentação + GQ até 22,32%)",
+      "fonteRemuneracao": "Tabela Carreira Especialista em Meio Ambiente (Lei 10.410/2002 — ref. 2026)",
+      "beneficios": "Auxílio-alimentação federal (R$ 1.000) + Gratificação de Qualificação (GQ: 7,44% / 14,85% / 22,32%) + GDAEM.",
+      "banca": "A definir (última: Cebraspe)",
+      "inscricaoFim": null,
+      "inscricaoTexto": "Aguarda encerramento/convocações do concurso atual",
+      "provaData": null,
+      "provaTexto": "Horizonte pós-2º sem/2027",
+      "criterio": "PROVÁVEL: Concurso atual do IBAMA vigora até agosto/2027; nova seleção entra no radar para reposição pós-validade.",
+      "linkPagina": "https://concursos.estrategia.com/portal/concursos-ambientais/",
+      "linkEdital": "",
+      "oculto": false
+    },
+    {
+      "id": "pf-perito",
+      "formacoes": [
+        "Engenharia Ambiental",
+        "Área Ambiental (Superior)"
+      ],
+      "fonteFinal": "Tabela de Subsídios da Carreira Policial Federal (Classe Especial — vigência 01/05/2026)",
+      "orgao": "Polícia Federal — Perito Criminal Federal (Áreas 20 e 22)",
+      "uf": "Nacional",
+      "esfera": "Federal",
+      "tipoOrgao": "Perícia / Polícia",
+      "status": "Provável",
+      "alerta": "MP 1.405/2026 criou 600 novos cargos",
+      "alertaNivel": "info",
+      "escolaridade": [
+        "Superior"
+      ],
+      "cargos": "Perito Criminal Federal — Área 22 (Meio Ambiente: 14 vagas em 2025) e Área 20 (Engenharia Ambiental)",
+      "vagasNum": 0,
+      "vagasTexto": "A definir (convocações do certame 2025 em 2027)",
+      "cotas": "Cotas federais (PcD e Negros)",
+      "salarioInicial": 27831.7,
+      "salarioInicialTexto": "R$ 27.831,70 (3ª Classe — tabela vigente desde 01/05/2026)",
+      "salarioFinal": 41350,
+      "salarioFinalTexto": "R$ 41.350,00 (Classe Especial — tabela vigente desde 01/05/2026)",
+      "fonteRemuneracao": "Tabela de Subsídios da Carreira Policial Federal (vigência 01/05/2026)",
+      "beneficios": "Subsídio federal em parcela única + auxílio-alimentação + adicional de fronteira (lotação prioritária Amazônia Legal/fronteiras na Área 22).",
+      "banca": "A definir (histórico: Cebraspe)",
+      "inscricaoFim": null,
+      "inscricaoTexto": "Aguarda esgotamento do CR 2025",
+      "provaData": null,
+      "provaTexto": "Horizonte 2027/2028",
+      "criterio": "PROVÁVEL: MP 1.405/2026 ampliou o teto legal em 600 cargos e há meta institucional de expansão do efetivo.",
+      "linkPagina": "https://blog.grancursosonline.com.br/concurso-policia-federal/",
+      "linkEdital": "",
+      "oculto": false
+    },
+    {
+      "id": "ana-federal",
+      "formacoes": [
+        "Engenharia / Hidrologia",
+        "Área Ambiental (Superior)"
+      ],
+      "fonteFinal": "Medida Provisória nº 1.286/2024 + Tabela de Remuneração MGI nº 90 (Classe Especial V — abr/2026)",
+      "orgao": "ANA — Agência Nacional de Águas e Saneamento Básico",
+      "uf": "DF / Nacional",
+      "esfera": "Federal",
+      "tipoOrgao": "Agências Reguladoras",
+      "status": "Provável",
+      "alerta": "Longo prazo — validade prorrogada até 11/11/2028",
+      "alertaNivel": "info",
+      "escolaridade": [
+        "Superior"
+      ],
+      "cargos": "Especialista em Regulação de Recursos Hídricos e Saneamento Básico (Gestão de Recursos Hídricos, Engenharia/Hidrologia)",
+      "vagasNum": 0,
+      "vagasTexto": "A definir (próximo ciclo pós-2028)",
+      "cotas": "Cotas federais",
+      "salarioInicial": 17000,
+      "salarioInicialTexto": "~R$ 17.000,00 (Especialista em Regulação — vigência abr/2026)",
+      "salarioFinal": 29119.71,
+      "salarioFinalTexto": "R$ 29.119,71 (Classe Especial, Padrão V — MP 1.286/2024)",
+      "fonteRemuneracao": "Tabela Agências Reguladoras Federais (MP nº 1.286/2024 — vigência abr/2026)",
+      "beneficios": "Subsídio de regulação federal + auxílio-alimentação + estabilidade estatutária.",
+      "banca": "A definir (última: Cebraspe)",
+      "inscricaoFim": null,
+      "inscricaoTexto": "Concurso 2024 vigente até nov/2028",
+      "provaData": null,
+      "provaTexto": "Horizonte pós-2028",
+      "criterio": "PROVÁVEL (Longo Prazo): DOU de 30/09/2026 prorrogou validade do concurso 2024 até 11/11/2028.",
+      "linkPagina": "https://www.gov.br/ana/pt-br/assuntos/noticias-e-eventos/noticias/concurso-publico-da-ana-para-o-cargo-de-especialista-em-regulacao-de-recursos-hidricos-e-saneamento-basico-e-prorrogado-ate-novembro-de-2028",
+      "linkEdital": "",
+      "oculto": false
+    }
+  ]
+}
